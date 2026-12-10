@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fotografia koncertowa. Muzyka, emocje i chwile, które zostają na dłużej.">
+  <title>Na żywo — fotografia koncertowa</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="home">
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Na żywo — strona główna">NA ŻYWO<span>.</span></a>
+    <nav aria-label="Nawigacja główna">
+      <a href="index.html" aria-current="page">Start</a>
+      <a href="portfolio.html">Portfolio <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="Zdjęcia koncertowe">
+      <div class="slides">
+        <div class="slide is-active" role="img" aria-label="Publiczność podczas koncertu" style="background-image: url('https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&amp;fit=crop&amp;w=2400&amp;q=85')"></div>
+        <div class="slide" role="img" aria-label="Światła i publiczność na festiwalu" style="background-image: url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&amp;fit=crop&amp;w=2400&amp;q=85')" hidden></div>
+        <div class="slide" role="img" aria-label="Koncertowa scena w świetle reflektorów" style="background-image: url('https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&amp;fit=crop&amp;w=2400&amp;q=85')" hidden></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> FOTOGRAFIA KONCERTOWA <span class="eyebrow-line"></span> EMOCJE NA ŻYWO</p>
+        <h1>MUZYKA<br><span>W KADRZE</span><span class="accent">.</span></h1>
+        <p class="hero-description">Dźwięki przemijają. Emocje zostają.<br>Historie ze sceny i spod sceny, zapisane w kadrach.</p>
+        <a class="button" href="portfolio.html">ODKRYJ PORTFOLIO <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-bottom">
+        <p class="hero-note"><span>01 — 03</span> &nbsp; / &nbsp; HISTORIE ZAPISANE ŚWIATŁEM</p>
+        <div class="carousel-controls" aria-label="Sterowanie karuzelą">
+          <span class="slide-count" aria-live="polite"><strong>01</strong> <span>/ 03</span></span>
+          <button type="button" class="pause" aria-label="Wstrzymaj automatyczną zmianę zdjęć" aria-pressed="false">PAUZA</button>
+          <button type="button" class="arrow previous" aria-label="Poprzednie zdjęcie">←</button>
+          <button type="button" class="arrow next" aria-label="Następne zdjęcie">→</button>
+        </div>
+      </div>
+      <div class="side-label" aria-hidden="true">GŁOŚNIEJ NIŻ SŁOWA &nbsp; / &nbsp; EST. TERAZ</div>
+    </section>
+  </main>
+</body>
+</html>
